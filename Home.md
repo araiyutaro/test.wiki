@@ -1,0 +1,1 @@
+[show](mangabox-internal://mangabox/show_alert_dialog?title=hoge&text=fuga)
